@@ -2,6 +2,7 @@
   "name": "@nuvek/ui",
   "version": "1.4.0",
   "description": "Shared nuvek design system — Tailwind v4 theme tokens and headless (Reka UI) Vue 3 components.",
+  "license": "MIT",
   "type": "module",
   "files": [
     "dist"
