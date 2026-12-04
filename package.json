@@ -28,26 +28,26 @@
     "prepare": "npm run build"
   },
   "peerDependencies": {
-    "reka-ui": "^2.10.5",
+    "reka-ui": "^2.12.0",
     "vue": "^3.5.0"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "tailwind-merge": "^3.7.0"
+    "tailwind-merge": "^3.7.2"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.3",
-    "@tailwindcss/vite": "^4.3.3",
-    "@vitejs/plugin-vue": "^6.0.9",
-    "@vue/test-utils": "^2.5.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "@vue/test-utils": "^2.6.0",
     "happy-dom": "^20.14.5",
-    "reka-ui": "^2.10.5",
+    "reka-ui": "^2.12.0",
     "tailwindcss": "^4.3.3",
     "typescript": "~5.9.3",
-    "vite": "^8.3.0",
-    "vitest": "^5.0.1",
-    "vue": "^3.5.43",
-    "vue-tsc": "^3.3.11"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.46",
+    "vue-tsc": "^3.3.14"
   }
 }
